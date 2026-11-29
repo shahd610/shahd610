@@ -6,7 +6,7 @@ I care about the result being useful, not just informative, so I start from what
 
 ## Teaching
 
-I teach data analysis to people starting out: Excel and Power Pivot, databases and SQL on SQL Server, Power BI, and Python, with hands-on work on real datasets.
+I teach data analysis to people starting out: Excel ,power Query ,Pivot Tables , Pivot Charts and Power Pivot, databases and SQL on SQL Server, Power BI, and Python, with hands-on work on real datasets.
 
 ## Skills
 
